@@ -75,7 +75,7 @@
           <h2 id="patch-title">패치노트</h2>
           <ol>
             <li>새로운 조합 공식과 새로운 방송 컨텐츠를 추가했습니다.</li>
-            <li>버려지는 에픽 소재나 강화 카드들의 밸런스를 조정했습니다</li>
+            <li>버려지는 에픽 이상 방송 소재들과. 일부 강화 카드들의 밸런스를 조정했습니다</li>
             <li>꿈틀이 보고싶다</li>
           </ol>
         </section>
@@ -84,7 +84,7 @@
     </section>
     <output id="save-status" aria-live="polite"></output>
   </main>
-  <script type="application/json" id="streamer-chunks">{"schema":1,"assets":{"dataUrl":{"bytes":96510995,"sha256":"2e48b6c0d1c288b17a53f8e267bbd3f1c33cd2308328d24fd8bedccf5df2a413","original":"Build/36c452903b8f7849692e0edbd239ee45.data.unityweb","parts":[{"index":0,"url":"Build/36c452903b8f7849692e0edbd239ee45.data.unityweb.part-000.bin","bytes":20971520,"sha256":"cd3350b730b9933ca6597659de9a7970c67576cbdbc14aebc8b50e70cecb9d09"},{"index":1,"url":"Build/36c452903b8f7849692e0edbd239ee45.data.unityweb.part-001.bin","bytes":20971520,"sha256":"2e23ba1a68b5769a3c21154d0d75202a088455369354abc96ab26403bbcce8b6"},{"index":2,"url":"Build/36c452903b8f7849692e0edbd239ee45.data.unityweb.part-002.bin","bytes":20971520,"sha256":"7360403d015c845f2d977b5308e9cddf6d5605eada88b4974f8f61ef71e7e339"},{"index":3,"url":"Build/36c452903b8f7849692e0edbd239ee45.data.unityweb.part-003.bin","bytes":20971520,"sha256":"68f9365505f300d8c996dd89d041a7d97cbb01d1f6a856bf1b1449fbfec25b08"},{"index":4,"url":"Build/36c452903b8f7849692e0edbd239ee45.data.unityweb.part-004.bin","bytes":12624915,"sha256":"67d56a021baff672dccb88d81e3c7e409febc054af3a5f3e80dcf992b044ed3c"}]}}}</script>
+  <script type="application/json" id="streamer-chunks">{"schema":1,"assets":{"dataUrl":{"bytes":108969326,"sha256":"8f110d3ec810d51e1f29883bf959b003e98fbf1c06d7c399057cddd13b8b4bda","original":"Build/78b2955aef9e336d98010010b31db20b.data.unityweb","parts":[{"index":0,"url":"Build/78b2955aef9e336d98010010b31db20b.data.unityweb.part-000.bin","bytes":20971520,"sha256":"8a9954a56c8962a0517c28fabbaf433c70ed5cc6a850144e724ecca4a42b1514"},{"index":1,"url":"Build/78b2955aef9e336d98010010b31db20b.data.unityweb.part-001.bin","bytes":20971520,"sha256":"b8f103724d4cba63bcb53a01b431b2f4a0d51f87ab7b6a6cc1b93a7866c77e30"},{"index":2,"url":"Build/78b2955aef9e336d98010010b31db20b.data.unityweb.part-002.bin","bytes":20971520,"sha256":"3f73e198b06e8c47ea9543aafdca9bb77c8b2e5d0ce355efe6c40781f3040338"},{"index":3,"url":"Build/78b2955aef9e336d98010010b31db20b.data.unityweb.part-003.bin","bytes":20971520,"sha256":"40cd4ccb79d9ff519d3ba54836116cd03fb02e0616bd13c057e31696e1705c5b"},{"index":4,"url":"Build/78b2955aef9e336d98010010b31db20b.data.unityweb.part-004.bin","bytes":20971520,"sha256":"e129143b5e4b7d0cb187844fd33cdae47296279e175723ba676c0f6618d61c7d"},{"index":5,"url":"Build/78b2955aef9e336d98010010b31db20b.data.unityweb.part-005.bin","bytes":4111726,"sha256":"74c969a39d8c50d788871868817fa869b952a67ba41402956ceec3d05f1fdc84"}]}}}</script>
   <script>
     (() => {
       "use strict";
@@ -143,9 +143,9 @@
       };
       const fail=(error)=>{if(failed)return;failed=true;releaseChunkBlobs();console.error(error);reveal("게임을 불러오지 못했어요.","다시 불러오기",()=>location.reload());};
       const config={
-        dataUrl:"Build/36c452903b8f7849692e0edbd239ee45.data.unityweb",
+        dataUrl:"Build/78b2955aef9e336d98010010b31db20b.data.unityweb",
         frameworkUrl:"Build/af1e1a5a97ed0791931b7fc2ff34d479.framework.js.unityweb",
-        codeUrl:"Build/28828a87ad19a0386c2d3cc5074e205b.wasm.unityweb",
+        codeUrl:"Build/220310c5b12e7dc078128553999f44af.wasm.unityweb",
         streamingAssetsUrl:"StreamingAssets",
         companyName:"LocalWorkshop",
         productName:"방송은 어려워",
@@ -208,7 +208,7 @@
         }catch(error){console.error(error);reveal("저장했어요. 이 탭을 닫아도 괜찮아요.","다시 시작",()=>location.reload());}
       };
       const loader=document.createElement("script");
-      loader.src="Build/b0b12ae8eca321ead94b87ff3273efad.loader.js";
+      loader.src="Build/c6b2546cdb5a29802ca5cd94922d1df4.loader.js";
       loader.onerror=()=>fail("Unity loader download failed");
       loader.onload=()=>{
         if(typeof createUnityInstance!=="function"){fail("Unity loader is unavailable");return;}
